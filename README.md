@@ -54,6 +54,11 @@
 - **设计记录**：仓库包含配置说明、链路测试条件与调试记录，可结合实际使用环境参考。
 - **公开资料**：原理图 PDF / SVG、嘉立创 EDA 工程、BOM、Gerber 和 STEP 模型。
 
+| 原理图（V1.0） | 3D 渲染 |
+| :---: | :---: |
+| <a href="https://github.com/mnblzs/usb3-redriver-pi3eqx7502/blob/main/hardware/schematic.pdf"><img src="https://raw.githubusercontent.com/mnblzs/usb3-redriver-pi3eqx7502/main/hardware/schematic.svg" width="300" alt="USB 3.0 ReDriver 中继板原理图 V1.0，含 SSTX / SSRX 双向信号通路、VBUS 与 3V3 供电、拨码配置网络"></a> | 待补 · `hardware/3d/render-3d.png`<br>嘉立创 EDA 导出 3D 预览后放入 |
+| SSTX / SSRX 双向通路、VBUS 与 3V3 供电、拨码配置（点击看 PDF） | 现有三维模型：`hardware/3d/3D_PCB2_4_2026-09-01.step` |
+
 [项目说明](https://github.com/mnblzs/usb3-redriver-pi3eqx7502) · [原理图](https://github.com/mnblzs/usb3-redriver-pi3eqx7502/blob/main/hardware/schematic.pdf) · [硬件文件](https://github.com/mnblzs/usb3-redriver-pi3eqx7502/tree/main/hardware)
 
 ### 重点：工训太阳能小车硬件
